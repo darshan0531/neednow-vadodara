@@ -1,0 +1,8 @@
+# Private local configuration (contains personal/payment settings)
+config.js
+
+# Common local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
