@@ -57,3 +57,18 @@ This project was developed with AI assistance using Claude. The project owner gu
 ## Live website
 
 https://neednowvadodara.netlify.app/
+
+## 📸 Screenshots
+
+### Homepage
+![NeedNow Homepage](screenshots/homepage.png)
+
+### Item Listings
+![Item Listings](screenshots/listings.png)
+
+### User Dashboard
+![User Dashboard](screenshots/dashboard.png)
+
+### Login & Signup
+![Login Page](screenshots/login.png)
+
